@@ -1,0 +1,234 @@
+{
+  "info": {
+    "_postman_id": "52f92aa5-311d-4fa6-a186-617d322af8f5",
+    "name": "Restaurant Microservices API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "56206580",
+    "_collection_link": "https://go.postman.co/collection/56206580-52f92aa5-311d-4fa6-a186-617d322af8f5?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Menu",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Menu",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "nama_menu",
+              "value": "Sushi",
+              "type": "text",
+              "description": "Enak",
+              "uuid": "a3d2648d-ddd6-4461-b129-792f23828bce"
+            },
+            {
+              "key": "deskripsi",
+              "value": "Enak",
+              "type": "text"
+            },
+            {
+              "key": "harga",
+              "value": "10000",
+              "type": "text"
+            },
+            {
+              "key": "kategori",
+              "value": "makanan",
+              "type": "text"
+            },
+            {
+              "key": "foto",
+              "type": "file",
+              "src": "/C:/Users/BONAR/Downloads/Sushi.jpg"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8002/api/menus",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8002",
+          "path": [
+            "api",
+            "menus"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Menu",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"nama_menu\":\"Sushi Premium\",\r\n    \"deskripsi\":\"Lebih enak\",\r\n    \"harga\":\"20000\",\r\n    \"kategori\":\"makanan\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8002/api/menus/8",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8002",
+          "path": [
+            "api",
+            "menus",
+            "8"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Menu by ID",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8002/api/menus/8",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8002",
+          "path": [
+            "api",
+            "menus",
+            "8"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Register",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8001/api/register?name&email&password",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8001",
+          "path": [
+            "api",
+            "register"
+          ],
+          "query": [
+            {
+              "key": "name",
+              "value": null,
+              "type": "text"
+            },
+            {
+              "key": "email",
+              "value": null,
+              "type": "text"
+            },
+            {
+              "key": "password",
+              "value": null,
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"email\": \"bonarhs@gmail.com\",\r\n    \"password\": \"12345678\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8001/api/login",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8001",
+          "path": [
+            "api",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Recipe",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8002/api/recipes",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8002",
+          "path": [
+            "api",
+            "recipes"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Recipe",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
